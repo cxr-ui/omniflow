@@ -2,7 +2,6 @@ import { Suspense } from 'react'
 import { UserButton } from '@clerk/nextjs'
 import DashboardContent from './DashboardContent'
 import Sidebar from '@/components/Sidebar'
-export const dynamic = 'force-dynamic'
 
 const nav = [
   { icon: '⚡', label: 'Dashboard', href: '/', active: true },
