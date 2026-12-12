@@ -1,26 +1,55 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
-
+/* ===== Animated "deep space" canvas (Linear/Vercel dark-first) ===== */
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(-45deg, #05060f, #0b1020, #141033, #05060f);
+  background-size: 400% 400%;
+  animation: gradientBG 22s ease infinite;
+  color: #e6e8ef;
+  min-height: 100vh;
 }
+@keyframes gradientBG {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+/* Subtle blueprint grid overlay = the "productive/technical" feel */
+.bg-grid {
+  background-image:
+    linear-gradient(rgba(255,255,255,0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.04) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+/* ===== Frosted glass cards (the 2026 SaaS standard) ===== */
+.glass {
+  background: rgba(20, 24, 45, 0.55);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.45);
+  transition: all 0.25s ease;
+}
+.glass:hover {
+  border-color: rgba(124, 92, 246, 0.45);
+  box-shadow: 0 0 30px rgba(124, 92, 246, 0.22);
+  transform: translateY(-2px);
+}
+
+/* ===== Gradient text for headings ===== */
+.text-gradient {
+  background: linear-gradient(90deg, #60a5fa, #a78bfa, #f0abfc);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* Button shine sweep */
+@keyframes shine { to { left: 200%; } }
+
+/* Futuristic scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #05060f; }
+::-webkit-scrollbar-thumb { background: #2a2f4a; border-radius: 4px; }
