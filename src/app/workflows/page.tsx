@@ -50,7 +50,7 @@ export default function WorkflowsPage() {
       <main className="flex-1 p-10">
         <header className="flex items-center justify-between mb-8">
           <h1 className="text-3xl font-bold text-gradient">Workflows</h1>
-          <UserButton afterSignOutUrl="/" />
+          <UserButton  />
         </header>
         <Suspense fallback={<div className="glass p-6 text-slate-400">Loading workflows...</div>}>
           <WorkflowsContent />

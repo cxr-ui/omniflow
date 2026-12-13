@@ -26,7 +26,7 @@ export default function Home() {
             <h1 className="text-3xl font-bold text-gradient">Automation Hub</h1>
             <p className="text-slate-400 mt-1">Connect your apps. Build workflows. Let AI do the rest.</p>
           </div>
-          <UserButton afterSignOutUrl="/" />
+          <UserButton  />
         </header>
 
         <Suspense fallback={<div className="glass p-6 mb-6 text-slate-400">Loading workspace…</div>}>

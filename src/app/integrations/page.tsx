@@ -8,7 +8,7 @@ export default function IntegrationsPage() {
       <main className="flex-1 p-10">
         <header className="flex items-center justify-between mb-8">
           <h1 className="text-3xl font-bold text-gradient">Integrations</h1>
-          <UserButton afterSignOutUrl="/" />
+          <UserButton  />
         </header>
         <div className="glass p-10 text-center">
           <p className="text-slate-400">Connect Gmail, Slack, Sheets, and 50+ apps.</p>
